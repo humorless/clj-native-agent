@@ -189,7 +189,7 @@ Built on:
 
 ## License
 
-Same as clj-native-agent project.
+MIT, same as the clj-native-agent project. See [LICENSE](../../LICENSE).
 
 ---
 
