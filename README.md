@@ -189,3 +189,7 @@ For detailed changes in each skill, see the individual CHANGELOG.md files in the
 - **Improve your code by separating mechanism from policy** by Arne Brasseur — https://lambdaisland.com/blog/2022-03-10-mechanism-vs-policy
 - **"One Year of LLM Usage with Clojure"** by Ivan Willig — https://www.iwillig.me/blog/one-year-of-llm-usage-with-clojure/#skills-prompts-and-opencode
 - **Inline def debugging** by Michiel Borkent — https://blog.michielborkent.nl/inline-def-debugging.html
+
+## License
+
+[MIT](LICENSE) © 2026 Laurence Chen
