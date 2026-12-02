@@ -1,6 +1,6 @@
 {
   "name": "clj-native-agent",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "AI-native skills for Clojure development with Coding Agent",
   "author": "Laurence Chen <humorless@gmail.com>",
   "license": "MIT",
@@ -14,14 +14,16 @@
     "ai",
     "debugging",
     "refactoring",
-    "skills"
+    "skills",
+    "java-interop"
   ],
   "skills": [
     "skills/clj-debug",
     "skills/clj-discover",
     "skills/clj-replace",
     "skills/clj-refactor",
-    "skills/clj-skill-eval"
+    "skills/clj-skill-eval",
+    "skills/clj-peel-and-wrap"
   ],
   "engines": {
     "node": ">=16.0.0"

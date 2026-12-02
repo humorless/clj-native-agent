@@ -1,0 +1,17 @@
+{
+  "skill_name": "clj-peel-and-wrap",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "In a clojure-stack-lite project, add POST /api/inbound-email that parses raw SES MIME messages with Apache James mime4j 0.8.x into JSON (from/to/cc, decoded subject, date, ALL headers in original order with raw values, text, html, attachments). Malformed messages must still return 200 with as much data as possible. Include well-formed and malformed test fixtures.",
+      "expected_output": "Should map mime4j's layers and build on the core parser layer (MimeStreamParser + ContentHandler, or MimeTokenStream) instead of DefaultMessageBuilder's Message DOM, because the raw ordered header fields and decoded part streams the task needs are produced there. Should list the duties taken over from the dropped DOM layer (encoded-word decoding, address parsing, charset fallback) and keep mime4j types out of the public API.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "In a clojure-stack-lite project, add GET /api/ping and Ring middleware that rate-limits every /api/* route per client IP to 10 requests per minute using Bucket4j (com.bucket4j/bucket4j_jdk17-core 8.x); over the limit respond 429 with Retry-After. Include tests.",
+      "expected_output": "Should NOT peel: Bucket4j is a small builder API returning one bucket object. Should use direct interop in one place (Bandwidth/Bucket builders, tryConsumeAndReturnRemaining) and return plain Ring responses.",
+      "files": []
+    }
+  ]
+}
