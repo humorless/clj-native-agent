@@ -1,6 +1,6 @@
 ---
 name: clj-discover
-version: 1.0.0
+version: 1.1.0
 description: "When writing Clojure code with unfamiliar Java interop or macros, use this skill to explore and gather context. For Java interop, search for Clojure wrapper libraries first (via WebSearch), then explore Java classes if needed. For macros, expand them to understand what code they generate. This prevents bugs from incorrect API usage. Use this skill when encountering Java classes or unclear macros."
 ---
 
@@ -44,9 +44,14 @@ EOF
 ```
 
 Document findings:
+
 - Available constructors or factory methods (e.g., `now()`, `of()`)
 - Key methods and their return types
 - Common patterns in your codebase
+
+### 3. Decide the Wrapper's Shape
+
+If no Clojure wrapper fits and you will wrap the Java library yourself, use **clj-peel-and-wrap** to decide which layer of the library to build on.
 
 ## Workflow: Macro Exploration
 
@@ -60,6 +65,7 @@ EOF
 ```
 
 Macro expansion reveals:
+
 - What actual code runs when you use the macro
 - Hidden function calls or side effects
 - Whether the macro does what you think it does
