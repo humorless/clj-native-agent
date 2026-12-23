@@ -1,8 +1,10 @@
 ---
 name: clj-refactor
-version: 1.0.0
-description: Scan files for mechanism/policy separation opportunities
+version: 1.1.0
+description: Use when a shared function is about to gain a flag or special case for one caller, when code gets copy-pasted and tweaked to be reused, or when asked to review code structure, extract a library, or separate mechanism from policy
 ---
+
+# Mechanism/Policy Separation
 
 Scan the specified files or directory for opportunities to improve
 mechanism/policy separation, following the principles below.
@@ -12,12 +14,14 @@ mechanism/policy separation, following the principles below.
 Using Arne Brasseur's definitions:
 
 **Mechanism** is code that is:
+
 - Unopinionated and context-free
 - Reusable across different business domains
 - Easy to test in isolation
 - Stable — changes slowly over time
 
 **Policy** is code that is:
+
 - Opinionated — reflects current business decisions
 - Contextual — tied to a specific domain
 - Expected to change frequently
