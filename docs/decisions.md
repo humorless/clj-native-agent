@@ -93,3 +93,9 @@ Reason: Verified: the 12 runs still pass; the 1.0.0 runs and the reviewer's thre
 Before: The bundle had no guidance on the shape of a Clojure wrapper around a Java library; clj-discover stopped at exploring the Java class.
 Decision: Add clj-peel-and-wrap 1.0.0, developed and first tested in the separate peel-and-wrap repo, and release 2.1.0 (a new skill, not a breaking change). clj-discover 1.1.0 gains a step 3 that points to it when no Clojure wrapper fits.
 Reason: In the clj-skill-eval run (skills/clj-peel-and-wrap/evals/RESULTS.md) both with-skill mime4j runs loaded the skill from its description and built on the core parser layer, while both without-skill runs used the DOM; all four passed their tests and lint. The clj-discover cross-reference is one sentence and was not separately tested.
+
+## 2026-12-23 — clj-refactor description states when to use it (1.1.0)
+
+Before: The description, "Scan files for mechanism/policy separation opportunities", said what the skill does and gave an agent no sign of when to load it.
+Decision: Describe trigger conditions only, in language-neutral terms: a shared function about to gain a flag or special case for one caller, code copy-pasted and tweaked to be reused, or a request to review code structure, extract a library, or separate mechanism from policy. The skill keeps its name, and its instructions are unchanged apart from an added title and blank lines for lint.
+Reason: The conditions draw on Arne Brasseur's mechanism/policy article (<https://lambdaisland.com/blog/2022-03-10-mechanism-vs-policy>) and are visible while working. Left out as likely false triggers: "about to commit or review" (nearly every change) and "tests need heavy setup or mocks" (often plain I/O). The effect on triggering has not been tested.

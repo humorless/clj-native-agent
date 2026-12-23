@@ -2,3 +2,6 @@
 .clj-kondo/
 .lsp/
 .nrepl-port
+
+# macOS Finder metadata
+.DS_Store
