@@ -2,7 +2,7 @@
 
 A collection of specialized Claude Code skills that help AI agents write, debug, and refactor Clojure code efficiently. These skills address the unique challenges of writing and maintaining Clojure in an AI-driven workflow.
 
-> **Version 2.1.0** — adds clj-peel-and-wrap, which decides the shape of a Clojure wrapper around a Java library. clj-discover now points to it. See [CHANGELOG](#changelog).
+> **Version 2.2.0** — the clj-refactor description now states when to use the skill, so an agent has a sign of when to load it. See [CHANGELOG](#changelog).
 
 ## Why These Skills?
 
@@ -170,6 +170,13 @@ These skills follow key principles:
 - **AI-Friendly**: Structured output, consistent interfaces, reduced context overhead
 
 ## Changelog
+
+### 2.2.0 Release (2026-12-23)
+
+- **clj-refactor**: [v1.1.0](./skills/clj-refactor/CHANGELOG.md)
+  - The description states trigger conditions instead of summarizing what the skill does; the instructions are unchanged
+  - The effect on automatic triggering has not been tested yet
+- clj-debug, clj-discover, clj-replace, clj-peel-and-wrap, clj-skill-eval: unchanged
 
 ### 2.1.0 Release (2026-12-02)
 
