@@ -4,7 +4,8 @@
 
 ### Changed
 
-- Rewrite the description as language-neutral trigger conditions ("Use when...") instead of a summary of what the skill does
+- Rewrite the description as language-neutral trigger conditions ("Use when...") instead of a summary of what the skill does. The effect on automatic triggering has not been tested yet
+- Add a title; the instructions are unchanged
 
 ## [1.0.0] - 2026-05-29
 

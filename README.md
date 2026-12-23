@@ -69,7 +69,7 @@ Use `/clj-replace` when Claude Code's `str_replace` fails due to formatting diff
 - Suggests refactoring patterns that separate concerns
 - Guides toward more flexible and testable code
 
-Use `/clj-refactor` to review code for design improvements.
+Use `/clj-refactor` when a shared function is about to gain a flag or special case for one caller, when code is being copy-pasted and tweaked, or to review code structure.
 
 ### clj-peel-and-wrap
 
@@ -174,7 +174,7 @@ These skills follow key principles:
 ### 2.2.0 Release (2026-12-23)
 
 - **clj-refactor**: [v1.1.0](./skills/clj-refactor/CHANGELOG.md)
-  - The description states trigger conditions instead of summarizing what the skill does; the instructions are unchanged
+  - The description states trigger conditions instead of summarizing what the skill does; the instructions are unchanged apart from an added title
   - The effect on automatic triggering has not been tested yet
 - clj-debug, clj-discover, clj-replace, clj-peel-and-wrap, clj-skill-eval: unchanged
 
