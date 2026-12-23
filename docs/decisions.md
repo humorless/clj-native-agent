@@ -99,3 +99,9 @@ Reason: In the clj-skill-eval run (skills/clj-peel-and-wrap/evals/RESULTS.md) bo
 Before: The description, "Scan files for mechanism/policy separation opportunities", said what the skill does and gave an agent no sign of when to load it.
 Decision: Describe trigger conditions only, in language-neutral terms: a shared function about to gain a flag or special case for one caller, code copy-pasted and tweaked to be reused, or a request to review code structure, extract a library, or separate mechanism from policy. The skill keeps its name, and its instructions are unchanged apart from an added title and blank lines for lint.
 Reason: The conditions draw on Arne Brasseur's mechanism/policy article (<https://lambdaisland.com/blog/2022-03-10-mechanism-vs-policy>) and are visible while working. Left out as likely false triggers: "about to commit or review" (nearly every change) and "tests need heavy setup or mocks" (often plain I/O). The effect on triggering has not been tested.
+
+## 2026-12-23 — Stop distributing through npm
+
+Before: package.json was added for npm publishing and 1.0.0 was published as `clj-native-agent`; 2.0.0, 2.1.0 and 2.2.0 were never published there, so npm served an outdated version.
+Decision: Distribute only from GitHub (`npx skills install humorless/clj-native-agent`). The npm package is deprecated with a message that gives this command. package.json stays, as the record of the version and the skill list, with `"private": true` so that `npm publish` refuses to run.
+Reason: npm installation is not something this project wants to support. Deprecated rather than unpublished because it can be undone and keeps the package name, so nobody else can publish under it.
